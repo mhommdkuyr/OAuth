@@ -1,188 +1,188 @@
 {
-  "run_id": "47645866441",
-  "generated_at_utc": "2026-12-06T12:33:59.346079+00:00",
+  "run_id": "47697573232",
+  "generated_at_utc": "2026-12-06T21:08:46.883247+00:00",
   "city": "Ibb, Yemen",
   "grid_size": "4",
-  "previous_database_rows": 3471,
-  "mahanaicoach_rows_this_run": 7593,
+  "previous_database_rows": 3523,
+  "mahanaicoach_rows_this_run": 8457,
   "gosom_rows_available": 1307,
   "openstreetmap_rows_available": 924,
-  "current_batch_mahanaicoach_rows": 7593,
-  "recovery_tile_rows_available": 7593,
-  "current_sources_rows_before_deduplication": 17417,
-  "new_unique_rows_added": 95,
-  "final_unique_rows": 3523,
-  "duplicate_rows_collapsed_in_this_merge": 17365,
+  "current_batch_mahanaicoach_rows": 8457,
+  "recovery_tile_rows_available": 8457,
+  "current_sources_rows_before_deduplication": 19145,
+  "new_unique_rows_added": 80,
+  "final_unique_rows": 3538,
+  "duplicate_rows_collapsed_in_this_merge": 19130,
   "coverage_note": "Best-effort collection, not a certified complete census. Search limits, geocoding boundaries, rate limits, query language and changing listings may omit places.",
   "field_coverage": {
     "name": {
-      "filled": 3521,
-      "total": 3523,
+      "filled": 3536,
+      "total": 3538,
       "percent": 99.94
     },
     "phone": {
-      "filled": 1938,
-      "total": 3523,
-      "percent": 55.01
+      "filled": 1953,
+      "total": 3538,
+      "percent": 55.2
     },
     "email": {
-      "filled": 45,
-      "total": 3523,
-      "percent": 1.28
+      "filled": 47,
+      "total": 3538,
+      "percent": 1.33
     },
     "website": {
-      "filled": 112,
-      "total": 3523,
-      "percent": 3.18
+      "filled": 115,
+      "total": 3538,
+      "percent": 3.25
     },
     "category": {
-      "filled": 3512,
-      "total": 3523,
-      "percent": 99.69
+      "filled": 3525,
+      "total": 3538,
+      "percent": 99.63
     },
     "address": {
-      "filled": 3511,
-      "total": 3523,
-      "percent": 99.66
+      "filled": 3524,
+      "total": 3538,
+      "percent": 99.6
     },
     "rating": {
-      "filled": 2617,
-      "total": 3523,
-      "percent": 74.28
+      "filled": 2630,
+      "total": 3538,
+      "percent": 74.34
     },
     "review_count": {
-      "filled": 2617,
-      "total": 3523,
-      "percent": 74.28
+      "filled": 2630,
+      "total": 3538,
+      "percent": 74.34
     },
     "google_maps_url": {
-      "filled": 3523,
-      "total": 3523,
+      "filled": 3538,
+      "total": 3538,
       "percent": 100.0
     },
     "latitude": {
-      "filled": 3523,
-      "total": 3523,
+      "filled": 3538,
+      "total": 3538,
       "percent": 100.0
     },
     "longitude": {
-      "filled": 3523,
-      "total": 3523,
+      "filled": 3538,
+      "total": 3538,
       "percent": 100.0
     },
     "place_id": {
-      "filled": 3523,
-      "total": 3523,
+      "filled": 3538,
+      "total": 3538,
       "percent": 100.0
     },
     "opening_hours": {
-      "filled": 2001,
-      "total": 3523,
-      "percent": 56.8
+      "filled": 2031,
+      "total": 3538,
+      "percent": 57.41
     },
     "thumbnail": {
-      "filled": 2311,
-      "total": 3523,
-      "percent": 65.6
+      "filled": 2334,
+      "total": 3538,
+      "percent": 65.97
     },
     "images": {
-      "filled": 982,
-      "total": 3523,
-      "percent": 27.87
+      "filled": 990,
+      "total": 3538,
+      "percent": 27.98
     },
     "photo_urls": {
-      "filled": 2320,
-      "total": 3523,
-      "percent": 65.85
+      "filled": 2343,
+      "total": 3538,
+      "percent": 66.22
     },
     "website_images": {
       "filled": 52,
-      "total": 3523,
-      "percent": 1.48
+      "total": 3538,
+      "percent": 1.47
     },
     "website_phones": {
       "filled": 18,
-      "total": 3523,
+      "total": 3538,
       "percent": 0.51
     },
     "website_address": {
       "filled": 7,
-      "total": 3523,
+      "total": 3538,
       "percent": 0.2
     },
     "website_opening_hours": {
       "filled": 4,
-      "total": 3523,
+      "total": 3538,
       "percent": 0.11
     },
     "instagram": {
-      "filled": 26,
-      "total": 3523,
-      "percent": 0.74
+      "filled": 25,
+      "total": 3538,
+      "percent": 0.71
     },
     "facebook": {
       "filled": 33,
-      "total": 3523,
-      "percent": 0.94
+      "total": 3538,
+      "percent": 0.93
     },
     "linkedin": {
-      "filled": 13,
-      "total": 3523,
-      "percent": 0.37
+      "filled": 12,
+      "total": 3538,
+      "percent": 0.34
     },
     "street_view_url": {
       "filled": 0,
-      "total": 3523,
+      "total": 3538,
       "percent": 0.0
     },
     "owner": {
-      "filled": 1631,
-      "total": 3523,
-      "percent": 46.3
+      "filled": 1636,
+      "total": 3538,
+      "percent": 46.24
     },
     "menu": {
       "filled": 0,
-      "total": 3523,
+      "total": 3538,
       "percent": 0.0
     },
     "order_online": {
       "filled": 4,
-      "total": 3523,
+      "total": 3538,
       "percent": 0.11
     },
     "reservations": {
       "filled": 1,
-      "total": 3523,
+      "total": 3538,
       "percent": 0.03
     },
     "price_range": {
       "filled": 0,
-      "total": 3523,
+      "total": 3538,
       "percent": 0.0
     },
     "about": {
-      "filled": 250,
-      "total": 3523,
-      "percent": 7.1
+      "filled": 262,
+      "total": 3538,
+      "percent": 7.41
     }
   },
   "output_column_count": 57,
   "additional_fields_beyond_eight_core": 49,
-  "records_with_all_eight_core_fields": 19,
+  "records_with_all_eight_core_fields": 21,
   "source_row_counts": {
-    "mahanaicoach_batch": 7593,
+    "mahanaicoach_batch": 8457,
     "gosom_available": 1307,
     "openstreetmap_available": 924
   },
   "source_engine_counts": {
     "gosom;mahanaicoach;openstreetmap": 2,
-    "gosom": 907,
-    "mahanaicoach": 1680,
-    "gosom;mahanaicoach": 39,
+    "gosom": 911,
+    "mahanaicoach": 1690,
+    "gosom;mahanaicoach": 40,
     "openstreetmap": 895
   },
   "collection_method": "Resumable spatial Google Maps batches plus public OpenStreetMap supplement and public-website enrichment; no proxy rotation configured.",
-  "records_with_any_photo_url": 2320,
+  "records_with_any_photo_url": 2343,
   "website_enrichment": {
     "cached_hosts": 278,
     "successful_hosts": 192,
