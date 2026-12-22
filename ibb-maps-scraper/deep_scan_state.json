@@ -15,7 +15,7 @@
     30
   ],
   "stage_index": 3,
-  "next_tile_index": 120,
+  "next_tile_index": 124,
   "completed_tiles": {
     "10:0": {
       "attempts": 1,
@@ -5086,6 +5086,30 @@
       "rows": 1992,
       "completed_at_utc": "2026-12-21T23:19:18.756835+00:00",
       "file": "deep_scan_tiles/grid_25/tile_0119.csv"
+    },
+    "25:120": {
+      "attempts": 1,
+      "rows": 2113,
+      "completed_at_utc": "2026-12-22T04:04:30.047668+00:00",
+      "file": "deep_scan_tiles/grid_25/tile_0120.csv"
+    },
+    "25:121": {
+      "attempts": 1,
+      "rows": 1985,
+      "completed_at_utc": "2026-12-22T04:15:10.454886+00:00",
+      "file": "deep_scan_tiles/grid_25/tile_0121.csv"
+    },
+    "25:122": {
+      "attempts": 1,
+      "rows": 2127,
+      "completed_at_utc": "2026-12-22T04:25:50.862708+00:00",
+      "file": "deep_scan_tiles/grid_25/tile_0122.csv"
+    },
+    "25:123": {
+      "attempts": 1,
+      "rows": 1990,
+      "completed_at_utc": "2026-12-22T04:35:11.246134+00:00",
+      "file": "deep_scan_tiles/grid_25/tile_0123.csv"
     }
   },
   "attempts": {
@@ -5933,7 +5957,11 @@
     "25:116": 1,
     "25:117": 1,
     "25:118": 1,
-    "25:119": 1
+    "25:119": 1,
+    "25:120": 1,
+    "25:121": 1,
+    "25:122": 1,
+    "25:123": 1
   },
   "failed_tiles": {},
   "overpass_complete": true,
@@ -5943,21 +5971,21 @@
   "target_reached": false,
   "scan_complete": false,
   "scan_status": "grid_25_in_progress",
-  "batch_runs": 211,
+  "batch_runs": 212,
   "last_batch_tiles": [
-    "25:116",
-    "25:117",
-    "25:118",
-    "25:119"
+    "25:120",
+    "25:121",
+    "25:122",
+    "25:123"
   ],
-  "last_batch_rows": 7477,
+  "last_batch_rows": 8215,
   "last_batch_errors": [],
   "started_at_utc": "2026-10-20T07:26:38.663001+00:00",
-  "updated_at_utc": "2026-12-21T23:19:30.975075+00:00",
+  "updated_at_utc": "2026-12-22T04:35:22.723006+00:00",
   "last_batch_successful_tiles": 4,
   "overpass_rows": 924,
-  "last_batch_finished_at_utc": "2026-12-21T23:19:19.265149+00:00",
-  "projected_unique_records": 3942,
+  "last_batch_finished_at_utc": "2026-12-22T04:35:11.724297+00:00",
+  "projected_unique_records": 3952,
   "gosom_completed_at_utc": "2026-10-20T09:01:33.517589+00:00",
   "current_stage_finished_at_utc": "2026-12-12T04:03:32.086736+00:00",
   "permanently_failed_tiles": []
